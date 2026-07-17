@@ -14,7 +14,12 @@
 
 ###
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=edanairis&theme=onedark)](https://git.io/streak-stats)
+<h2 align="left">Github Stats</h2>
+
+###
+
+<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=edanairis&theme=tokyonight" alt="GitHub Streak" /></a>
+
 
 
 
