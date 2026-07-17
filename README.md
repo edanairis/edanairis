@@ -10,6 +10,12 @@
 
 ###
 
-<p align="left">🎓 Computer Engineering Student<br>    💻 Building web projects and learning along the way<br>    🚀 Curious by nature, passionate about technology<br>    📚 Reading, learning, and creating<br>    📫 How to reach me contactoedanairiscolina@gmail.com</p>
+<p align="left">🎓 Computer Engineering Student<br>    💻 Building backend projects and learning along the way<br>    🚀 Curious by nature, passionate about technology<br>    📚 Reading, learning, and creating<br>    📫 How to reach me contactoedanairiscolina@gmail.com</p>
+
+###
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=edanairis&theme=onedark)](https://git.io/streak-stats)
+
+
 
 
