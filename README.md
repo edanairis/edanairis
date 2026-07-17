@@ -18,7 +18,7 @@
 
 ###
 
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=edanairis&theme=tokyonight" alt="GitHub Streak" /></a>
+<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=edanairiscolina&theme=tokyonight" alt="GitHub Streak" /></a>
 
 
 
