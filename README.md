@@ -19,6 +19,7 @@
 ###
 
 <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=edanairis&theme=tokyonight" alt="GitHub Streak" /></a>
+![Most Used Languages](https://raw.githubusercontent.com/cesaralvrz/github-stats-transparent/output/generated/languages.svg)
 
 
 
