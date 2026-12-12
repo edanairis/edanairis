@@ -9,7 +9,7 @@
 <h2 align="left">About me</h2>
 
 ###
-[![Gmail Badge](https://img.shields.io/badge/-cesaralvrzll-c14438?style=social&logo=Gmail&logoColor=red&link=mailto:contactoedanairiscolina@gmail.com)](mailto:contactoedanairiscolina@gmail.com)
+[![Gmail Badge](https://img.shields.io/badge/-edanairis-c14438?style=social&logo=Gmail&logoColor=red&link=mailto:contactoedanairiscolina@gmail.com)](mailto:contactoedanairiscolina@gmail.com)
 [![GitHub followers](https://img.shields.io/github/followers/edanairis?label=Follow&style=social)](https://github.com/edanairis) 
 <p align="left">🎓 Computer Engineering Student<br>    💻 Building backend projects and learning along the way<br>    🚀 Curious by nature, passionate about technology<br>    📚 Reading, learning, and creating<br>    📫 How to reach me contactoedanairiscolina@gmail.com</p>
 
